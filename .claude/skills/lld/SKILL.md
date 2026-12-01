@@ -1,6 +1,6 @@
 ---
 name: lld
-description: Cria, revisa e atualiza o LLD (design de baixo nível). Use quando pedirem um LLD ou especificação técnica, e em qualquer tarefa que mude o que ele registra (regras, valores, estados, rotas, tabelas, variáveis de ambiente, decisões) ou entregue um item planejado.
+description: Cria, revisa e atualiza o LLD (design de baixo nível, `docs/lld.md`). Use ao pedirem um LLD ou especificação técnica, ou quando uma tarefa mudar regras, valores, estados, rotas, tabelas ou decisões de um LLD que já existe, ou entregar um item que ele marca como planejado.
 ---
 
 # LLD por entrevista
@@ -13,7 +13,7 @@ description: Cria, revisa e atualiza o LLD (design de baixo nível). Use quando 
 | Revisão | Pedido para revisar ou conferir o LLD inteiro | `references/revisao.md`, `references/criar.md` (as seções "Fontes", "A entrevista" e "Gravar") |
 | Atualizar | Uma mudança pontual no meio de outra tarefa (um prazo novo, uma rota implementada, uma regra que o código mudou), sem rodada de abertura nem entrevista | `references/atualizar.md` |
 
-A revisão só começa a pedido do usuário.
+A revisão só começa a pedido do usuário. Os modos Atualizar e Revisão só valem se o documento já existir; senão, use Criar.
 
 O molde está em `assets/lld.md`: o comentário de cada seção diz o que escrever e com que detalhe, e guia os três modos.
 
@@ -67,13 +67,7 @@ As únicas seções opcionais são "Cliente" e "Ambiente de desenvolvimento", ap
 
 ## Decisões e ADRs
 
-Uma decisão vira ADR só quando passa nos três testes:
-
-1. Difícil de reverter: mudar de ideia depois custa caro.
-2. Alguém sem o contexto perguntaria por quê, ou proporia o contrário.
-3. Houve uma escolha real: alternativas sérias, e um motivo para a escolhida.
-
-A que não passa fica só no texto da seção em que se aplica, ou na tabela de bibliotecas da seção 1, com o porquê numa linha. O ADR fica em `docs/adr/NNNN-slug.md`, a partir do molde `assets/adr.md`. A numeração é uma só para o HLD e o LLD: o próximo número é o maior da pasta mais um. A seção Decisões do documento é o índice dos ADRs dele. Uma decisão trocada não se edita: o ADR antigo passa a `status: substituída por NNNN`, e o novo entra com número novo. Um porquê ou um custo que falta fica "a definir" no ADR, com a pendência em Questões em aberto.
+Siga `.claude/skills/_comum/decisoes-adr.md`. No LLD, a decisão que não passa nos testes também pode ficar na tabela de bibliotecas da seção 1, com o porquê numa linha.
 
 ## Diagramas
 
@@ -81,10 +75,4 @@ Mermaid: `stateDiagram-v2` em entidade com mais de dois estados, com o evento em
 
 ## Na conversa
 
-Vale em todos os modos e também fora deles, quando o usuário pergunta sobre o documento. O terminal quebra tabelas largas e mostra o Mermaid como código, então a forma do arquivo fica no arquivo, e a conversa usa o que se lê no terminal:
-
-- Alternativas nunca vão em tabela. Cada uma é um item de lista: a letra e o nome numa linha, "Prós:" e "Contras:" nas linhas de baixo.
-- Uma tabela só aparece para o conteúdo que vai para o documento, e só se couber na largura do terminal (poucas colunas, células curtas). Se não couber, cada linha dela vira um item de lista ("1. API: monólito modular em NestJS · descartada: vários serviços").
-- Diagramas não vão como código Mermaid: viram lista, uma seta, transição ou relação por linha, com o rótulo ("pendente → pago: pagamento confirmado"). O Mermaid é montado da lista confirmada e só vai para o arquivo. Numa mudança, mostre só as linhas que mudam, com o antes e o depois.
-
-Fontes do molde: SWEBOK v4 (detailed design), IEEE 1016 (pontos de vista), arc42 (visão de blocos, visão de execução, conceitos transversais), C4 model, "Design Docs at Google" (Malte Ubl), OpenAPI Initiative ("Keep a Single Source of Truth") e ADRs de Michael Nygard.
+Siga `.claude/skills/_comum/conversa.md`.

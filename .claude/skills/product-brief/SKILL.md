@@ -1,6 +1,6 @@
 ---
 name: product-brief
-description: Conduz uma entrevista com o usuário, uma rodada por seção, e grava um product brief a partir de um molde próprio. Use sempre que o usuário pedir para criar, rascunhar, estruturar ou revisar um product brief, brief de produto, documento de concepção ou "one-pager" de um produto, ou disser que quer conceber um produto, app, site, API ou ferramenta nova e ainda não tem o escopo escrito, mesmo que não use a palavra "brief".
+description: Entrevista o usuário, uma rodada por seção, e grava um product brief. Use ao pedirem para criar, rascunhar ou estruturar um product brief, brief de produto ou one-pager, ou ao dizerem que querem conceber um produto novo (app, site, API, ferramenta) sem ter o escopo escrito, mesmo sem a palavra "brief".
 ---
 
 # Product brief por entrevista
@@ -21,6 +21,7 @@ Percorra as seções do molde na ordem, **uma rodada por seção**. Se a seção
 
 - Nomeie a seção e diga em uma frase para que ela serve.
 - Faça de 1 a 4 perguntas numeradas, juntas, tiradas da orientação da seção. Seções simples, como o Glossário, cabem em uma só. Quando o que o usuário já contou dá base, acrescente a sua sugestão de resposta: ela ajuda quando a ideia ainda está vaga, e o usuário pode só dizer "ok". Sem base, como no nome do autor ou no orçamento, pergunte direto, porque uma sugestão inventada e aceita com "ok" vira fato no brief.
+- Se o usuário pedir rapidez ou já tiver dado muito contexto, junte rodadas de seções simples, sem pular o que só ele responde (um valor, uma meta, uma escolha).
 - Espere as respostas antes de passar à próxima seção. Uma resposta pode mudar as seguintes, então não adiante perguntas de seções futuras.
 - Se uma resposta desatualizar um texto já combinado, como um público estreitado depois de uma hipótese escrita, atualize esse texto na hora e avise em uma linha, sem esperar o fim da entrevista.
 
